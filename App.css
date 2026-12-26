@@ -48,6 +48,87 @@ body {
   color: #b76b3d;
 }
 
+/* NAVBAR LAYOUT */
+.navbar {
+  position: relative;
+  z-index: 1000;
+}
+
+.nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+
+.menu-toggle {
+  display: none;
+}
+
+.menu-icon {
+  display: none;
+}
+
+/* MOBILE NAVBAR */
+@media screen and (max-width: 768px) {
+  .navbar {
+    min-height: 75px;
+    padding: 15px 5%;
+  }
+
+  .logo {
+    font-size: 23px;
+  }
+
+  .menu-icon {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    cursor: pointer;
+    padding: 8px;
+    z-index: 1002;
+  }
+
+  .menu-icon span {
+    width: 26px;
+    height: 2px;
+    background: #351c13;
+    border-radius: 3px;
+    transition: 0.3s ease;
+  }
+
+  .nav-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: #f7eddf;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    padding: 25px 20px 30px;
+    box-shadow: 0 8px 15px rgba(53, 28, 19, 0.08);
+  }
+
+  .menu-toggle:checked ~ .nav-menu {
+    display: flex;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    align-items: center;
+    gap: 22px;
+  }
+
+  .nav-links a {
+    font-size: 15px;
+  }
+
+  .signup-btn {
+    margin-top: 5px;
+  }
+}
+
 .signup-btn {
   background: #492719;
   color: white;
