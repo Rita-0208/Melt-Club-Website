@@ -10,22 +10,37 @@ gsap.registerPlugin(ScrollTrigger);
 function Navbar() {
   return (
     <nav className="navbar">
-      <div className="logo">MELT CLUB<span>.</span></div>
-
-      <div className="nav-links">
-        <a href="#flavours">Flavours</a>
-        <a href="#craft">Our Craft</a>
-        <a href="#ingredients">Ingredients</a>
-        <a href="#story">Our Story</a>
+      <div className="logo">
+        MELT CLUB<span>.</span>
       </div>
 
-      <a href="#signup" className="signup-btn">
-  SIGN UP NOW ↗
-</a>
+      <input
+        type="checkbox"
+        id="menu-toggle"
+        className="menu-toggle"
+      />
+
+      <label htmlFor="menu-toggle" className="menu-icon">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <div className="nav-menu">
+        <div className="nav-links">
+          <a href="#flavours">Flavours</a>
+          <a href="#craft">Our Craft</a>
+          <a href="#ingredients">Ingredients</a>
+          <a href="#story">Our Story</a>
+        </div>
+
+        <a href="#signup" className="signup-btn">
+          SIGN UP NOW ↗
+        </a>
+      </div>
     </nav>
   );
 }
-
 // SLIDE DATA
 const slides = [
   {
